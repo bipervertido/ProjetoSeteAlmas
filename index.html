@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O Desaparecimento de Sofia Razante</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="warning">
+  <img class="sign" src="assets/aviso.png" alt="">
+  <div class="box">
+    <h1>AVISO DE SENSIBILIDADE</h1>
+    <p><b>O Desaparecimento de Sofia Razante</b> é um jogo de terror.</p>
+    <p>Ele contém <b>cenas fortes</b>, <b>sons altos e repentinos</b>, sustos, luzes piscantes e efeitos de vídeo que podem afetar pessoas sensíveis, incluindo quem tem epilepsia fotossensível.</p>
+    <p>Recomendamos jogar com fones de ouvido, em um ambiente tranquilo. A critério do jogador.</p>
+    <button id="btnContinue">Continuar</button>
+  </div>
+</div>
+
+<div id="stage" class="hidden">
+  <div id="frame">
+    <video id="loopVid" src="assets/loop.mp4" muted loop playsinline preload="auto"></video>
+    <video id="introVid" src="assets/intro.mp4" muted playsinline preload="auto"></video>
+    <ul id="menuList">
+      <li class="sel" data-act="new">Iniciar Jogo</li>
+      <li data-act="continue">Continuar</li>
+    </ul>
+  </div>
+</div>
+
+<audio id="menuAudio" src="assets/menu_loop.wav" loop preload="auto"></audio>
+<audio id="noiseAudio" src="assets/noise_loop.wav" loop preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
