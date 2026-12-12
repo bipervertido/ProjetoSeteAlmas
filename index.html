@@ -26,7 +26,31 @@
     <ul id="menuList">
       <li class="sel" data-act="new">Iniciar Jogo</li>
       <li data-act="continue">Continuar</li>
+      <li data-act="settings">Configurações</li>
     </ul>
+    <div id="settings">
+      <div class="row sel" data-row="voice"><span class="lbl">Voz</span><span class="arr" data-d="-1">&lt;</span><span class="bar"></span><span class="arr" data-d="1">&gt;</span><span class="val"></span></div>
+      <div class="row" data-row="music"><span class="lbl">Música</span><span class="arr" data-d="-1">&lt;</span><span class="bar"></span><span class="arr" data-d="1">&gt;</span><span class="val"></span></div>
+      <div class="row back" data-row="back">Voltar</div>
+    </div>
+  </div>
+
+  <div id="news" class="hidden">
+    <div id="newsFrame">
+      <div id="screen">
+        <div class="layer" id="lAnchor"><img id="anchorImg" src="assets/reportagem/jornalista_01.png" alt=""></div>
+        <div class="layer" id="lCidade"><video src="assets/reportagem/cidade.mp4" muted playsinline preload="auto"></video></div>
+        <div class="layer" id="lCarro"><video src="assets/reportagem/carro.mp4" muted playsinline preload="auto"></video></div>
+        <div class="layer" id="lGarotos"><video src="assets/reportagem/garotos.mp4" muted playsinline preload="auto"></video></div>
+        <div class="layer" id="lOnibus"><img src="assets/reportagem/onibus.png" alt=""></div>
+        <div id="poster"><img src="assets/reportagem/cartazes.png" alt=""></div>
+        <div id="scan"></div>
+        <div id="tag">JORNAL MINEIRO</div>
+        <div id="sub"></div>
+      </div>
+      <img id="tvImg" src="assets/reportagem/tv.png" alt="">
+      <div id="fadeBlack"></div>
+    </div>
   </div>
 </div>
 

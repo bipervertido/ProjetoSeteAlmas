@@ -22,8 +22,46 @@ html,body{height:100%;background:#000;overflow:hidden;color:#f2f2f2;font-family:
 #frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #loopVid{visibility:hidden}
 
-#menuList{position:absolute;left:0;right:0;top:75%;list-style:none;text-align:center;font-size:5.2cqw;line-height:1;opacity:0;transition:opacity .6s}
+#menuList{position:absolute;left:0;right:0;top:75.5%;list-style:none;text-align:center;font-size:3.8cqw;line-height:1;opacity:0;transition:opacity .6s}
 #menuList.show{opacity:1}
 #menuList li{position:relative;display:block;width:max-content;margin:0 auto .4em;cursor:pointer;text-transform:uppercase;letter-spacing:.02em;text-shadow:2px 0 rgba(255,40,40,.3),-2px 0 rgba(40,220,255,.3)}
 #menuList li::before{content:">";position:absolute;left:-1.3em;visibility:hidden}
 #menuList li.sel::before{visibility:visible}
+
+/* ---------- REPORTAGEM (dentro da TV) ---------- */
+#news{position:absolute;inset:0;background:#000;display:flex;align-items:center;justify-content:center;z-index:10}
+#newsFrame{position:relative;width:min(100vw,177.68vh);aspect-ratio:1672/941;background:#000;overflow:hidden}
+/* área verde da TV (em % da imagem 1672x941) */
+#screen{position:absolute;left:39.23%;top:8.18%;width:54.37%;height:67.58%;container-type:inline-size;background:#000;overflow:hidden;filter:contrast(1.05) saturate(.9)}
+#tvImg{position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+#screen .layer{position:absolute;inset:0;opacity:0;background:#000;display:flex;align-items:center;justify-content:center}
+#screen .layer img,#screen .layer video{width:100%;height:100%;object-fit:cover;object-position:0% 50%;image-rendering:pixelated}
+#poster{position:absolute;z-index:35;right:5cqw;top:5cqw;width:26cqw;opacity:0;transition:opacity 1.4s ease-in;border:.5cqw solid #e8e8e0;transform:rotate(2deg);background:#000}
+#poster.show{opacity:1}
+#poster img{display:block;width:100%;height:auto;image-rendering:pixelated}
+#screen .layer.fade{transition:opacity 1.4s ease-in}
+#scan{position:absolute;inset:0;z-index:40;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,0) 2px,rgba(0,0,0,.16) 3px),radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+#tag{position:absolute;z-index:41;left:7cqw;top:6cqw;font-size:2.4cqw;letter-spacing:.08em;background:rgba(0,0,0,.65);padding:.4em .8em;color:#fff;border-left:.6cqw solid #d22;opacity:0;transition:opacity .6s}
+#tag.show{opacity:1}
+#sub{position:absolute;z-index:41;left:50%;bottom:5cqw;transform:translateX(-50%);width:84%;text-align:center;font-size:3.1cqw;line-height:1.35;color:#fff;background:rgba(0,0,0,.72);padding:.5em .8em;text-shadow:2px 0 rgba(255,40,40,.3),-2px 0 rgba(40,220,255,.3);opacity:0;transition:opacity .2s}
+#sub.show{opacity:1}
+#sub .ghost{visibility:hidden}
+#sub .cur{display:inline-block;width:.55em;height:1em;margin-left:.08em;vertical-align:-.12em;background:#fff;animation:blink .5s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+#fadeBlack{position:absolute;inset:0;z-index:60;background:#000;opacity:1;pointer-events:none;transition:opacity 1s}
+#fadeBlack.clear{opacity:0}
+
+/* ---------- CONFIGURAÇÕES ---------- */
+#settings{position:absolute;left:0;right:0;top:75.5%;text-align:center;font-size:3.4cqw;line-height:1;opacity:0;pointer-events:none;transition:opacity .4s;text-shadow:2px 0 rgba(255,40,40,.3),-2px 0 rgba(40,220,255,.3)}
+#settings.show{opacity:1;pointer-events:auto}
+#settings h2{font-weight:400;font-size:4.4cqw;letter-spacing:.04em;margin-bottom:.7em;color:#ffe600}
+#settings .row{position:relative;display:flex;align-items:center;justify-content:center;gap:.6em;width:max-content;margin:0 auto .5em;cursor:pointer;text-transform:uppercase}
+#settings .row::before{content:">";position:absolute;left:-1.3em;visibility:hidden}
+#settings .row.sel::before{visibility:visible}
+#settings .lbl{width:4.6em;text-align:left}
+#settings .arr{cursor:pointer;padding:0 .2em}
+#settings .arr:hover{color:#ffe600}
+#settings .bar{display:flex;gap:.18em;cursor:pointer}
+#settings .bar i{display:block;width:.7em;height:1em;background:#3a3a3a}
+#settings .bar i.on{background:#f2f2f2}
+#settings .val{width:2.6em;text-align:left}
